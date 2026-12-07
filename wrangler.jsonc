@@ -2,8 +2,8 @@
 	"name": "hive3747",
 	"compatibility_date": "2026-11-01",
 	"routes": [
-		{ "pattern": "hive3747.com/*", "zone_name": "hive3747.com" },
-		{ "pattern": "www.hive3747.com/*", "zone_name": "hive3747.com" }
+		{ "pattern": "hive3747.com", "custom_domain": true },
+		{ "pattern": "www.hive3747.com", "custom_domain": true }
 	],
 	"assets": {
 		"directory": "./build",
